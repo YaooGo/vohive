@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/iniwex5/vohive/internal/modem"
-	"github.com/iniwex5/vohive/pkg/logger"
+	"github.com/YaooGo/vohive/internal/modem"
+	"github.com/YaooGo/vohive/pkg/logger"
 )
 
 // 后端模式常量

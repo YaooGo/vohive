@@ -4,8 +4,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/iniwex5/vohive/internal/db"
-	"github.com/iniwex5/vohive/internal/proxy/server"
+	"github.com/YaooGo/vohive/internal/db"
+	"github.com/YaooGo/vohive/internal/proxy/server"
 )
 
 const (

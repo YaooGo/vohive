@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/iniwex5/vohive/internal/apduarbiter"
+	"github.com/YaooGo/vohive/internal/apduarbiter"
 )
 
 type uiccTransport interface {

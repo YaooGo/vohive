@@ -11,9 +11,9 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/iniwex5/vohive/internal/backend"
-	"github.com/iniwex5/vohive/internal/config"
-	"github.com/iniwex5/vohive/internal/device"
+	"github.com/YaooGo/vohive/internal/backend"
+	"github.com/YaooGo/vohive/internal/config"
+	"github.com/YaooGo/vohive/internal/device"
 )
 
 type ussdDeviceBackendStub struct {

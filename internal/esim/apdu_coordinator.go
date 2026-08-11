@@ -6,8 +6,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/iniwex5/vohive/internal/apduarbiter"
-	"github.com/iniwex5/vohive/pkg/logger"
+	"github.com/YaooGo/vohive/internal/apduarbiter"
+	"github.com/YaooGo/vohive/pkg/logger"
 )
 
 type apduSessionInfo struct {

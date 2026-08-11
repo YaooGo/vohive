@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/iniwex5/vohive/internal/modem"
+	"github.com/YaooGo/vohive/internal/modem"
 	runtimee911 "github.com/iniwex5/vowifi-go/runtimehost/e911"
 )
 

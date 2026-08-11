@@ -7,9 +7,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/iniwex5/vohive/internal/config"
-	"github.com/iniwex5/vohive/internal/netprobe"
-	"github.com/iniwex5/vohive/pkg/mbim"
+	"github.com/YaooGo/vohive/internal/config"
+	"github.com/YaooGo/vohive/internal/netprobe"
+	"github.com/YaooGo/vohive/pkg/mbim"
 )
 
 const (

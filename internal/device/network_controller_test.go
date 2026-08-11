@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/iniwex5/vohive/internal/backend"
-	"github.com/iniwex5/vohive/internal/config"
-	mbimcore "github.com/iniwex5/vohive/internal/mbim"
+	"github.com/YaooGo/vohive/internal/backend"
+	"github.com/YaooGo/vohive/internal/config"
+	mbimcore "github.com/YaooGo/vohive/internal/mbim"
 )
 
 type fakeController struct {

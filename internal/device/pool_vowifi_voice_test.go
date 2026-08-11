@@ -3,7 +3,7 @@ package device
 import (
 	"testing"
 
-	"github.com/iniwex5/vohive/internal/config"
+	"github.com/YaooGo/vohive/internal/config"
 	"github.com/iniwex5/vowifi-go/runtimehost"
 )
 

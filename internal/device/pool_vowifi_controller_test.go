@@ -12,12 +12,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/iniwex5/vohive/internal/apduarbiter"
-	"github.com/iniwex5/vohive/internal/backend"
-	"github.com/iniwex5/vohive/internal/cardpolicy"
-	"github.com/iniwex5/vohive/internal/config"
-	"github.com/iniwex5/vohive/internal/vowifihost"
-	"github.com/iniwex5/vohive/pkg/logger"
+	"github.com/YaooGo/vohive/internal/apduarbiter"
+	"github.com/YaooGo/vohive/internal/backend"
+	"github.com/YaooGo/vohive/internal/cardpolicy"
+	"github.com/YaooGo/vohive/internal/config"
+	"github.com/YaooGo/vohive/internal/vowifihost"
+	"github.com/YaooGo/vohive/pkg/logger"
 	"github.com/iniwex5/vowifi-go/runtimehost"
 )
 

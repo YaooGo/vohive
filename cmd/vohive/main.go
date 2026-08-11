@@ -13,19 +13,19 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/iniwex5/vohive/internal/api"
-	"github.com/iniwex5/vohive/internal/config"
-	"github.com/iniwex5/vohive/internal/db"
-	"github.com/iniwex5/vohive/internal/device"
-	"github.com/iniwex5/vohive/internal/notify"
-	proxyserver "github.com/iniwex5/vohive/internal/proxy/server"
-	"github.com/iniwex5/vohive/internal/proxy/traffic"
-	"github.com/iniwex5/vohive/internal/upstreamproxy"
+	"github.com/YaooGo/vohive/internal/api"
+	"github.com/YaooGo/vohive/internal/config"
+	"github.com/YaooGo/vohive/internal/db"
+	"github.com/YaooGo/vohive/internal/device"
+	"github.com/YaooGo/vohive/internal/notify"
+	proxyserver "github.com/YaooGo/vohive/internal/proxy/server"
+	"github.com/YaooGo/vohive/internal/proxy/traffic"
+	"github.com/YaooGo/vohive/internal/upstreamproxy"
 	"github.com/iniwex5/vowifi-go/runtimehost/carrier"
 	"github.com/iniwex5/vowifi-go/runtimehost/voicehost"
 
-	"github.com/iniwex5/vohive/internal/web"
-	"github.com/iniwex5/vohive/pkg/logger"
+	"github.com/YaooGo/vohive/internal/web"
+	"github.com/YaooGo/vohive/pkg/logger"
 )
 
 func main() {

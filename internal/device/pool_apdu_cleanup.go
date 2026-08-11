@@ -6,9 +6,9 @@ import (
 
 	"github.com/iniwex5/quectel-qmi-go/pkg/qmi"
 	qmimanager "github.com/iniwex5/quectel-qmi-go/pkg/manager"
-	qmipkg "github.com/iniwex5/vohive/internal/qmi"
-	"github.com/iniwex5/vohive/internal/backend"
-	"github.com/iniwex5/vohive/pkg/logger"
+	qmipkg "github.com/YaooGo/vohive/internal/qmi"
+	"github.com/YaooGo/vohive/internal/backend"
+	"github.com/YaooGo/vohive/pkg/logger"
 )
 
 var startupSIMAuthLogicalChannelsToClose = []int{1, 2, 3, 4}

@@ -6,8 +6,8 @@ import (
 	"sync"
 
 	qqbot "github.com/iniwex5/qqbot"
-	"github.com/iniwex5/vohive/internal/config"
-	"github.com/iniwex5/vohive/pkg/logger"
+	"github.com/YaooGo/vohive/internal/config"
+	"github.com/YaooGo/vohive/pkg/logger"
 )
 
 type qqApp interface {

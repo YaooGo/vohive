@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/iniwex5/vohive/internal/backend"
-	"github.com/iniwex5/vohive/pkg/logger"
+	"github.com/YaooGo/vohive/internal/backend"
+	"github.com/YaooGo/vohive/pkg/logger"
 	"github.com/iniwex5/vowifi-go/runtimehost/identity"
 )
 

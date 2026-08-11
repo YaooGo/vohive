@@ -13,12 +13,12 @@ import (
 
 	sgp22 "github.com/damonto/euicc-go/v2"
 	"github.com/gin-gonic/gin"
-	"github.com/iniwex5/vohive/internal/apduarbiter"
-	"github.com/iniwex5/vohive/internal/config"
-	"github.com/iniwex5/vohive/internal/db"
-	"github.com/iniwex5/vohive/internal/device"
-	"github.com/iniwex5/vohive/internal/esim"
-	"github.com/iniwex5/vohive/internal/modem"
+	"github.com/YaooGo/vohive/internal/apduarbiter"
+	"github.com/YaooGo/vohive/internal/config"
+	"github.com/YaooGo/vohive/internal/db"
+	"github.com/YaooGo/vohive/internal/device"
+	"github.com/YaooGo/vohive/internal/esim"
+	"github.com/YaooGo/vohive/internal/modem"
 	"golang.org/x/sync/singleflight"
 )
 

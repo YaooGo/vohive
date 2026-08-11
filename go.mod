@@ -1,4 +1,4 @@
-module github.com/iniwex5/vohive
+module github.com/YaooGo/vohive
 
 go 1.26.3
 

@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/iniwex5/vohive/internal/modem"
+	"github.com/YaooGo/vohive/internal/modem"
 )
 
 type atRadioSnapshotTestQuerier struct {

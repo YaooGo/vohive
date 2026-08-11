@@ -9,8 +9,8 @@ import (
 	"time"
 	"encoding/hex"
 
-	dev "github.com/iniwex5/vohive/internal/device"
-	mbimcore "github.com/iniwex5/vohive/internal/mbim"
+	dev "github.com/YaooGo/vohive/internal/device"
+	mbimcore "github.com/YaooGo/vohive/internal/mbim"
 )
 
 func main() {

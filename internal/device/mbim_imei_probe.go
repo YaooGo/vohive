@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	mbimcore "github.com/iniwex5/vohive/internal/mbim"
-	"github.com/iniwex5/vohive/pkg/logger"
+	mbimcore "github.com/YaooGo/vohive/internal/mbim"
+	"github.com/YaooGo/vohive/pkg/logger"
 )
 
 const mbimProxyAbstractSocket = "@mbim-proxy"

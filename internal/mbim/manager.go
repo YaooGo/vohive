@@ -11,10 +11,10 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/iniwex5/vohive/internal/apduarbiter"
-	"github.com/iniwex5/vohive/internal/simaid"
-	"github.com/iniwex5/vohive/pkg/logger"
-	"github.com/iniwex5/vohive/pkg/mbim"
+	"github.com/YaooGo/vohive/internal/apduarbiter"
+	"github.com/YaooGo/vohive/internal/simaid"
+	"github.com/YaooGo/vohive/pkg/logger"
+	"github.com/YaooGo/vohive/pkg/mbim"
 )
 
 const defaultMaxControlTransfer = 4096

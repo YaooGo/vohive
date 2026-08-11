@@ -4,7 +4,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/iniwex5/vohive/internal/db"
+	"github.com/YaooGo/vohive/internal/db"
 )
 
 func initPolicyTestDB(t *testing.T) {

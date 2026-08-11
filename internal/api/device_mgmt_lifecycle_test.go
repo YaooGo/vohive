@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/iniwex5/vohive/internal/config"
-	"github.com/iniwex5/vohive/internal/device"
-	"github.com/iniwex5/vohive/internal/modem"
+	"github.com/YaooGo/vohive/internal/config"
+	"github.com/YaooGo/vohive/internal/device"
+	"github.com/YaooGo/vohive/internal/modem"
 	"github.com/iniwex5/vowifi-go/runtimehost"
 )
 

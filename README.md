@@ -6,6 +6,8 @@
 
 > 面向高通 4G/LTE/5G 模组（Quectel EC20/EC25/EC21/EG25/EM20 等）的综合管理与代理服务平台。
 
+> 本仓库由 [YaooGo](https://github.com/YaooGo/vohive) 维护，基于上游项目进行定制开发；原始许可证与版权通知保留在 [LICENSE](LICENSE)。
+
 VoHive 把模组热插拔管理、SOCKS5/HTTP 代理编排、短信收发、VoWiFi/IMS 通话、eSIM 全生命周期管理整合到一个服务里,并提供一套现代化的响应式 Web 管理后台。
 
 ## 核心特性
